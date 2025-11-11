@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Гра з кубиками до 3 перемог</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="welcome"></h1>
+
+  <div class="game-container">
+    <div class="dice" id="playerDice">⚀</div>
+
+    <div class="scoreboard">
+      <p><span id="playerName"></span>: <span id="playerScore">0</span></p>
+      <p>Комп’ютер: <span id="computerScore">0</span></p>
+    </div>
+
+    <div class="dice" id="computerDice">⚀</div>
+  </div>
+
+  <button id="playBtn">Грати раунд</button>
+  <button id="restartBtn" style="display:none;">Грати ще раз</button>
+
+  <div class="result" id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
